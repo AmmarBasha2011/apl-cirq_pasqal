@@ -1,0 +1,20 @@
+{
+  "name": "cirq_pasqal",
+  "package": "cirq-pasqal",
+  "version": "1.0.0",
+  "title": "مكتبة cirq_pasqal — مكتبة cirq_pasqal للغة APL للغة APL",
+  "description": "مكتبة cirq_pasqal للغة APL. كلمات عربية للغة APL تلف حزمة cirq_pasqal.",
+  "entry": "cirq_pasqal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cirq-pasqal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cirq_pasqal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cirq_pasqal"
+}
